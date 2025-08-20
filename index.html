@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>International Cyber News</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    body {
+        margin: 0;
+        font-family: 'Roboto', sans-serif;
+        background-color: #f4f4f4;
+        color: #333;
+    }
+    /* Loader */
+    #loader {
+        position: fixed;
+        top:0; left:0;
+        width:100%; height:100%;
+        background:#1a1f2b;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        z-index:9999;
+        color:#fff;
+    }
+    .loader-bar {
+        width: 300px;
+        height: 14px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 7px;
+        overflow:hidden;
+        margin-top:20px;
+    }
+    .loader-progress {
+        width:0%;
+        height:100%;
+        background: linear-gradient(90deg, #00c8ff, #00ffa5);
+        border-radius:7px;
+        animation: load 5s forwards;
+    }
+    @keyframes load { 0% {width:0%} 100% {width:100%} }
+    .loader-text { margin-top:15px; opacity:0; animation:fadeInText 5s forwards; }
+    @keyframes fadeInText { to{opacity:1} }
+
+    /* Content */
+    #content { display:none; padding:20px; max-width:900px; margin:0 auto; }
+    header {
+        background:#1a1a1a; color:#fff; padding:15px 20px; display:flex; align-items:center; gap:15px; justify-content:center;
+    }
+    header img { height:50px; border-radius:5px; }
+    header h1 { margin:0; font-size:2em; }
+    .article-title { font-size:1.8em; margin-bottom:10px; }
+    .article-date { color:#888; font-size:0.9em; margin-bottom:20px; }
+    img.article-img { max-width:100%; height:auto; margin:20px 0; border-radius:5px; }
+    p { line-height:1.6; margin-bottom:15px; }
+    footer { text-align:center; padding:15px; font-size:0.9em; color:#555; background:#eee; margin-top:30px; }
+</style>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+    <img src="https://i.imgur.com/gUD2NJn.jpeg" alt="Logo" style="width:130px; border-radius:8px; box-shadow:0 0 15px rgba(0,200,255,0.4);">
+    <div class="loader-bar"><div class="loader-progress"></div></div>
+    <div class="loader-text">Loading International Cyber News...</div>
+</div>
+
+<!-- Content -->
+<div id="content">
+    <header>
+        <img src="https://i.imgur.com/gUD2NJn.jpeg" alt="Logo">
+        <h1>International Cyber News</h1>
+    </header>
+    <div class="article">
+        <div class="article-title">Mysterious Hacker "Grimjester" Shakes Global Networks</div>
+        <div class="article-date">Published: August 20, 2025</div>
+        <img class="article-img" src="https://i.imgur.com/Kz3J1ZH.jpeg" alt="Grimjester">
+        <p><strong>Grimjester</strong>, a young hacker with a fearsome reputation, has reportedly penetrated multiple corporate and government networks. 
+        Even at a young age, Grimjester has demonstrated the ability to disable critical servers within minutes and exploit hidden security vulnerabilities to acquire sensitive information.</p>
+        <p>Experts in the cybersecurity community have cited Grimjester's skills in system exploitation, digital reconnaissance, and cyber stealth techniques as extraordinary. 
+        The hacker's identity remains largely unknown, sparking both fascination and concern worldwide.</p>
+        <p>Authorities are monitoring the situation closely, warning organizations to review their network defenses as this elusive hacker continues to make headlines in the digital realm.</p>
+    </div>
+    <footer>
+        &copy; 2025 International Cyber News. All Rights Reserved.
+    </footer>
+</div>
+
+<script>
+    setTimeout(function(){
+        document.getElementById('loader').style.display='none';
+        document.getElementById('content').style.display='block';
+    },5000);
+</script>
+
+</body>
+</html>
